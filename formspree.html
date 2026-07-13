@@ -1,68 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Form</title>
-
-    <style>
-        body{
-            font-family:Arial,sans-serif;
-            background:#f4f4f4;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-            height:100vh;
-        }
-
-        .container{
-            background:#fff;
-            padding:30px;
-            border-radius:10px;
-            box-shadow:0 0 10px rgba(0,0,0,.2);
-            width:350px;
-        }
-
-        input, textarea{
-            width:100%;
-            padding:10px;
-            margin:10px 0;
-            border:1px solid #ccc;
-            border-radius:5px;
-        }
-
-        button{
-            width:100%;
-            padding:10px;
-            background:#007BFF;
-            color:white;
-            border:none;
-            border-radius:5px;
-            cursor:pointer;
-        }
-
-        button:hover{
-            background:#0056b3;
-        }
-    </style>
+    <title>FormSubmit Example</title>
 </head>
 <body>
 
-<div class="container">
-    <h2>Contact Us</h2>
+<form action="https://formsubmit.co/hirthishdpk@gmail.com" method="POST">
 
-    <form action="https://formsubmit.co/hirthishdpk@gmail.com" method="POST">
+    <!-- Optional -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
 
-        <input type="text" name="name" placeholder="Your Name" required>
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
 
-        <input type="email" name="email" placeholder="hirthishdpk@gmail.com" required>
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
 
-        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <label>Message:</label><br>
+    <textarea name="message" required></textarea><br><br>
 
-        <button type="submit">Send</button>
+    <button type="submit">Send</button>
 
-    </form>
-</div>
+</form>
 
 </body>
 </html>
